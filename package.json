@@ -1,0 +1,34 @@
+{
+  "name": "graveyard",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "spike": "tsx src/spike.ts",
+    "ingest": "tsx src/ingest.ts",
+    "report": "tsx src/report.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "snapshot": "tsx scripts/snapshot.ts"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "tsx": "^4.23.15",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "next": "15",
+    "react": "19",
+    "react-dom": "19",
+    "zod": "^4.6.7"
+  }
+}
